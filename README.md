@@ -15,6 +15,9 @@
 
 涉及领域：智能座舱、智慧家居、具身智能、物联网、社交
 
+持续开源：
+[NextSelf](https://github.com/simonniex/NextSelf) —— 一个以培养时间观念和执行力为核心的个人成长Android App。
+
 ---
 
 ## 🧱 技术栈
@@ -108,5 +111,5 @@
 </p>
 
 <blockquote>
-  <p>更多Bug，更多Success。</p>
+  <p>以无限的热情去拥抱创新。</p>
 </blockquote>
